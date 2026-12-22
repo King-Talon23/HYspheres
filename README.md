@@ -17,3 +17,6 @@ Blockbench plugin for creating true `.blockymodel` spheres in Hytale using alpha
 
 ## Notes
 - Animate `<Name>_Pivot` to spin/tilt the whole sphere.
+
+## 2:1 Texture Template
+![2:1 Sphere Texture Template](sphere_2to1_template.png)
